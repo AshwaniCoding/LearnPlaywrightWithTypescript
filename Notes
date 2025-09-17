@@ -1,0 +1,30 @@
+Github: https://github.com/venkatesh-db/UST_PlayWright_Delivery/tree/main/Ustdata%20
+
+
+  npm init playwright@latest
+    to initialize the playwright directory
+
+  npx playwright test
+    Runs the end-to-end tests.
+
+  npx playwright test --ui
+    Starts the interactive UI mode.
+
+  npx playwright test --project=chromium
+    Runs the tests only on Desktop Chrome.
+
+  npx playwright test example
+    Runs the tests in a specific file.
+
+  npx playwright test --debug
+    Runs the tests in debug mode.
+
+  npx playwright codegen
+    Auto generate tests with Codegen.
+
+  npx playwright show-report
+    To show the report
+
+---------------------------------------------------------
+
+- npx playwright test --headed : for running all the tests in headed mode
